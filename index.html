@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Italian Chaskaa Cafe & Resto</title>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --brand-green: #1a3c34;
+    --brand-yellow: #facc15;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0a0a0a;
+    color: white;
+}
+
+/* animation */
+.fade-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-[#1a3c34] flex items-center justify-between px-4 py-3">
+    
+    <h1 class="text-yellow-400 font-bold text-lg">
+        Italian Chaskaa
+    </h1>
+
+    <a href="https://wa.me/919266242557" target="_blank"
+    class="bg-yellow-400 text-black px-3 py-2 rounded-full text-xs font-bold">
+        WhatsApp
+    </a>
+
+</nav>
+
+<!-- HERO -->
+<section class="relative h-[55vh] sm:h-[65vh] md:h-[85vh] flex items-center justify-center text-center px-4 overflow-hidden pt-20">
+
+<div class="absolute inset-0">
+<img src="exterior.jpg"
+onerror="this.src='https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600'"
+class="w-full h-full object-cover object-center brightness-[0.5]">
+</div>
+
+<div class="relative z-10 fade-up">
+<h4 class="text-yellow-400 uppercase text-xs mb-2 tracking-widest">
+Authentic Italian Taste
+</h4>
+
+<h1 class="text-3xl md:text-6xl font-bold mb-4" style="font-family: 'Playfair Display', serif;">
+Italian <span class="text-yellow-400">Chaskaa</span>
+</h1>
+
+<p class="text-gray-300 text-sm mb-6 max-w-sm mx-auto">
+Premium Pizzas, Burgers & Momos in a luxury cafe vibe.
+</p>
+
+<a href="#menu"
+class="bg-yellow-400 text-black px-6 py-3 rounded-full text-xs font-bold uppercase">
+Explore Menu
+</a>
+</div>
+
+</section>
+
+<!-- AMBIENCE -->
+<section class="py-14 px-4 bg-white text-black">
+
+<div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+
+<div class="fade-up">
+<h2 class="text-3xl mb-4 text-green-900" style="font-family: 'Playfair Display', serif;">
+Premium Ambience
+</h2>
+
+<p class="text-gray-600 text-sm mb-6">
+Cozy green vibes perfect for dates & family time.
+</p>
+
+<div class="bg-gray-100 p-4 rounded-xl border-l-4 border-yellow-500 flex gap-3">
+<span>🎂</span>
+<div>
+<p class="font-bold text-sm">Party Bookings</p>
+<p class="text-xs text-gray-500">Birthday & Get-togethers</p>
+</div>
+</div>
+
+</div>
+
+<div class="fade-up">
+<img src="interior.jpg"
+onerror="this.src='https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800'"
+class="rounded-xl shadow-xl w-full">
+</div>
+
+</div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="py-14 px-4">
+
+<div class="text-center mb-10 fade-up">
+<h2 class="text-3xl text-yellow-400" style="font-family: 'Playfair Display', serif;">
+Our Specialties
+</h2>
+</div>
+
+<div class="grid gap-6 md:grid-cols-3 max-w-6xl mx-auto">
+
+<div class="bg-[#161616] rounded-xl overflow-hidden fade-up">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800" class="h-52 w-full object-cover">
+<div class="p-4 text-center"><h3 class="font-bold">Pizzas</h3></div>
+</div>
+
+<div class="bg-[#161616] rounded-xl overflow-hidden fade-up">
+<img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=800" class="h-52 w-full object-cover">
+<div class="p-4 text-center"><h3 class="font-bold">Burgers</h3></div>
+</div>
+
+<div class="bg-[#161616] rounded-xl overflow-hidden fade-up">
+<img src="https://images.unsplash.com/photo-1541167760496-162955ed8a9f?auto=format&fit=crop&w=800" class="h-52 w-full object-cover">
+<div class="p-4 text-center"><h3 class="font-bold">Coffee</h3></div>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-[#1a3c34] text-center py-10 px-4 fade-up">
+
+<p class="text-sm mb-3">Ghaziabad</p>
+
+<a href="tel:+919266242557" class="block text-yellow-400 font-bold mb-2">
+Call: 9266242557
+</a>
+
+<a href="https://wa.me/919266242557" target="_blank" class="block text-green-400 font-bold">
+WhatsApp Message
+</a>
+
+</footer>
+
+<!-- SCROLL ANIMATION -->
+<script>
+const elements = document.querySelectorAll('.fade-up');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+});
+
+elements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
